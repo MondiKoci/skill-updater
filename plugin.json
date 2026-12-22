@@ -4,6 +4,12 @@
   "description": "Audits all installed Antigravity skills and plugin bundles across global, workspace, and skills.sh locations to detect stale skills, upstream updates, and broken skill references.",
   "version": "1.0.0",
   "logo": "assets/logo.svg",
+  "author": {
+    "name": "Mondi Koci",
+    "url": "https://github.com/MondiKoci"
+  },
+  "repository": "https://github.com/MondiKoci/skill-updater",
+  "license": "MIT",
   "suggestedPrompts": [
     "Check all my installed skills for updates or stale content",
     "Audit my global and workspace skills and update any outdated ones",
