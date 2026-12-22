@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- 10% margin baked in: content stays within [14..114] -->
+  <rect x="16" y="16" width="96" height="96" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="5"/>
+  <!-- Circular refresh arrows -->
+  <path d="M40 60A24 24 0 0 1 83 45" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M85 35V47H73" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 68A24 24 0 0 1 45 83" stroke="#34D399" stroke-width="6" stroke-linecap="round"/>
+  <path d="M43 93V81H55" stroke="#34D399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Center checkmark -->
+  <path d="M55 64L62 71L74 57" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
